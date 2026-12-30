@@ -87,14 +87,14 @@ Four projects I'd want you to see first.
   <br/>
   <sub>Live stats card via <a href="https://gitshine.com/stats/Pragadees15">gitshine.com</a> · updates automatically</sub>
   <br/><br/>
-  <a href="https://github.com/zichen0116/commit-coast">
+  <a href="https://readme.commit.press/designs/summit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/coast-dark.svg">
-      <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/coast-light.svg" alt="Commit Coast — an animated pixel railway crossing a sunset bay above Pragadeeswaran's year of GitHub contribution lights" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme.commit.press/api/readme?user=Pragadees15&art=summit&palette=terminal">
+      <img src="https://readme.commit.press/api/readme?user=Pragadees15&art=summit&palette=alpine" alt="The Summit — Pragadeeswaran's GitHub year drawn as layered mountain silhouettes" width="100%">
     </picture>
   </a>
   <br/>
-  <sub>Commit Coast · my GitHub year as a pixel railway · refreshed daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/coast.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
+  <sub>The Summit · my GitHub year as a layered mountain range · live SVG via <a href="https://readme.commit.press/designs/summit">README.art</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
 </div>
 
 ## 06 / The garden
