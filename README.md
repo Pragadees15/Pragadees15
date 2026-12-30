@@ -57,8 +57,8 @@ Four projects I'd want you to see first.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,flask,pytorch,tensorflow,opencv,docker,aws,git&amp;perline=13&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,flask,pytorch,tensorflow,opencv,docker,aws,git&amp;perline=13&amp;theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Flask, PyTorch, TensorFlow, OpenCV, Docker, AWS, Git" width="80%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cnextjs%2Cnodejs%2Cflask%2Cpytorch%2Ctensorflow%2Copencv%2Cdocker%2Caws%2Cgit&amp;perline=13&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cnextjs%2Cnodejs%2Cflask%2Cpytorch%2Ctensorflow%2Copencv%2Cdocker%2Caws%2Cgit&amp;perline=13&amp;theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Flask, PyTorch, TensorFlow, OpenCV, Docker, AWS, Git" width="80%">
   </picture>
 </div>
 
