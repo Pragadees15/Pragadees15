@@ -101,10 +101,14 @@ Four projects I'd want you to see first.
 
 <div align="center">
   <a href="https://github.com/egorthinks/git-bonsai">
-    <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/bonsai.gif" alt="Animated pixel-art bonsai tree grown from Pragadeeswaran's GitHub history" width="316">
+    <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/bonsai.gif" alt="Animated pixel-art bonsai tree grown from Pragadeeswaran's GitHub history" width="300">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/yalongwastaken/git-koi">
+    <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/koi/koi.gif" alt="Animated pixel-art koi drawn from Pragadeeswaran's GitHub activity" width="300">
   </a>
   <br/>
-  <sub>My commit history as a living bonsai · grown daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/bonsai.yml">GitHub Actions</a> · <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
+  <sub>My commit history as a living garden · bonsai grown daily and koi redrawn nightly by <a href="https://github.com/Pragadees15/Pragadees15/tree/main/.github/workflows">GitHub Actions</a> · <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a> · <a href="https://github.com/yalongwastaken/git-koi">git-koi</a></sub>
 </div>
 
 ## 07 / Let's talk
