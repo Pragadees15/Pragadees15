@@ -13,6 +13,6 @@
   "retryOn429": true,
   "retryCount": 2,
   "retryDelay": 3,
-  "aliveStatusCodes": [200, 206, 301, 302, 303, 307, 308, 429]
+  "aliveStatusCodes": [200, 206, 301, 302, 303, 307, 308, 429, 999]
 }
 
