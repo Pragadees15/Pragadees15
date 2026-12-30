@@ -5,13 +5,18 @@
       <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/header-light.png" alt="Pragadeeswaran K — AI/ML engineer building human-centered AI. M.Sc. Applied Data Science at Heriot-Watt University; B.Tech AI from SRMIST (CGPA 9.39/10)." width="100%">
     </picture>
   </a>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;pause=1400&amp;color=9DF0B4&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=M.Sc.+Applied+Data+Science+%40+Heriot-Watt;Computer+Vision+%C2%B7+Deep+Learning+%C2%B7+Reinforcement+Learning;Notebook+%E2%86%92+production">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;pause=1400&amp;color=346538&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=M.Sc.+Applied+Data+Science+%40+Heriot-Watt;Computer+Vision+%C2%B7+Deep+Learning+%C2%B7+Reinforcement+Learning;Notebook+%E2%86%92+production" alt="M.Sc. Applied Data Science at Heriot-Watt — computer vision, deep learning, reinforcement learning, notebook to production." width="80%">
+  </picture>
 </div>
 
 <p align="center">
-  <a href="https://pragadeeswaran.com/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://pragadeeswaran.com/resume"><strong>Résumé</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pragadees15/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:pragadees1323@gmail.com"><strong>Email</strong></a>
+  <a href="https://pragadeeswaran.com/"><img src="https://img.shields.io/badge/Portfolio-pragadeeswaran.com-346538?style=flat-square&amp;logo=vercel&amp;logoColor=white&amp;labelColor=111111" alt="Portfolio: pragadeeswaran.com"></a>&nbsp;
+  <a href="https://pragadeeswaran.com/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-346538?style=flat-square&amp;logo=readdotcv&amp;logoColor=white&amp;labelColor=111111" alt="Résumé"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/pragadees15/"><img src="https://img.shields.io/badge/LinkedIn-pragadees15-346538?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=111111" alt="LinkedIn: pragadees15"></a>&nbsp;
+  <a href="mailto:pragadees1323@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-346538?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=111111" alt="Email: Say hello"></a>
 </p>
 
 ---
@@ -52,6 +57,13 @@ Four projects I'd want you to see first.
 
 ## 04 / Toolkit
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,flask,pytorch,tensorflow,opencv,docker,aws,git&amp;perline=13&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,flask,pytorch,tensorflow,opencv,docker,aws,git&amp;perline=13&amp;theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Flask, PyTorch, TensorFlow, OpenCV, Docker, AWS, Git" width="80%">
+  </picture>
+</div>
+
 | Layer | Tools I reach for |
 | :--- | :--- |
 | **Languages** | Python · TypeScript · JavaScript · SQL · Java · Dart · HTML/CSS |
@@ -63,12 +75,21 @@ Four projects I'd want you to see first.
 ## 05 / GitHub, lately
 
 <div align="center">
+  <a href="https://gitshine.com/stats/Pragadees15">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/card/Pragadees15?theme=dark">
+      <img src="https://gitshine.com/card/Pragadees15?theme=light" alt="Pragadeeswaran K's GitHub stats — contributions, streaks, stars, and top languages" width="100%">
+    </picture>
+  </a>
+  <br/>
+  <sub>Live stats card via <a href="https://gitshine.com/stats/Pragadees15">gitshine.com</a> · updates automatically</sub>
+  <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadees15/Pragadees15/output/github-contribution-grid-snake-dark.svg">
     <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/output/github-contribution-grid-snake.svg" alt="Snake animation moving across Pragadeeswaran's GitHub contribution graph" width="100%">
   </picture>
   <br/>
-  <sub>Auto-generated daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/snake.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
+  <sub>Contribution snake · auto-generated daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/snake.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
 </div>
 
 ## 06 / Let's talk
