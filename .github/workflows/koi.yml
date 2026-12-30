@@ -28,7 +28,7 @@ jobs:
         with:
           login: Pragadees15
           body: white
-          size: 512x256
+          size: 320x256
           scale: "1"
           output-dir: assets/koi
 
