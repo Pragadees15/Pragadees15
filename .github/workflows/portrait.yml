@@ -1,0 +1,45 @@
+name: Update dithered portrait
+
+on:
+  push:
+    paths:
+      - ".github/workflows/portrait.yml"
+  schedule:
+    - cron: "0 4 1 * *" # First of each month, 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+
+jobs:
+  portrait:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render dithered portrait
+        uses: 0xharkirat/dither-portrait@v1
+        with:
+          username: Pragadees15
+          out-dir: assets
+          prefix: portrait
+          size: "330"
+          grid: "120"
+          frames: "16"
+          ink-dark: "#9df0b4"
+          ink-light: "#111111"
+
+      - name: Publish changed portrait
+        run: |
+          git add -- assets/portrait-dark.svg assets/portrait-light.svg
+          if git diff --cached --quiet -- assets/portrait-dark.svg assets/portrait-light.svg; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update dithered portrait" -- assets/portrait-dark.svg assets/portrait-light.svg
+          git push origin "HEAD:$GITHUB_REF"

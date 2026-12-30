@@ -23,6 +23,11 @@
 
 ## 01 / About
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/portrait-dark.svg">
+  <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/portrait-light.svg" alt="Animated dithered portrait of Pragadeeswaran K" width="180" align="right">
+</picture>
+
 I'm an **AI/ML engineer** building human-centered AI. I take machine learning ideas from notebook to production — fast experiments, reproducible pipelines, and interfaces people actually want to use.
 
 I'm currently pursuing an **M.Sc. in Applied Data Science at Heriot-Watt University, Edinburgh** (2026–2027), after graduating with a **B.Tech in Artificial Intelligence from SRMIST** (CGPA **9.39/10**, top decile).
@@ -82,12 +87,14 @@ Four projects I'd want you to see first.
   <br/>
   <sub>Live stats card via <a href="https://gitshine.com/stats/Pragadees15">gitshine.com</a> · updates automatically</sub>
   <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadees15/Pragadees15/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/output/github-contribution-grid-snake.svg" alt="Snake animation moving across Pragadeeswaran's GitHub contribution graph" width="100%">
-  </picture>
+  <a href="https://github.com/zichen0116/commit-coast">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/coast-dark.svg">
+      <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/coast-light.svg" alt="Commit Coast — an animated pixel railway crossing a sunset bay above Pragadeeswaran's year of GitHub contribution lights" width="100%">
+    </picture>
+  </a>
   <br/>
-  <sub>Contribution snake · auto-generated daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/snake.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
+  <sub>Commit Coast · my GitHub year as a pixel railway · refreshed daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/coast.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
 </div>
 
 ## 06 / Let's talk

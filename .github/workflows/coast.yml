@@ -1,0 +1,49 @@
+name: Update Commit Coast artwork
+
+on:
+  push:
+    paths:
+      - ".github/workflows/coast.yml"
+  schedule:
+    - cron: "23 3 * * *" # Daily 03:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+
+jobs:
+  coast:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render light-mode coast
+        uses: zichen0116/commit-coast@v1
+        with:
+          username: Pragadees15
+          theme: sunset
+          motion: "true"
+          output: assets/coast-light.svg
+
+      - name: Render dark-mode coast
+        uses: zichen0116/commit-coast@v1
+        with:
+          username: Pragadees15
+          theme: midnight
+          motion: "true"
+          output: assets/coast-dark.svg
+
+      - name: Publish changed artwork
+        run: |
+          git add -- assets/coast-light.svg assets/coast-dark.svg
+          if git diff --cached --quiet -- assets/coast-light.svg assets/coast-dark.svg; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Commit Coast artwork" -- assets/coast-light.svg assets/coast-dark.svg
+          git push origin "HEAD:$GITHUB_REF"
