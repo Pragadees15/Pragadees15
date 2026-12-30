@@ -97,7 +97,17 @@ Four projects I'd want you to see first.
   <sub>Commit Coast · my GitHub year as a pixel railway · refreshed daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/coast.yml">GitHub Actions</a> · <a href="https://github.com/Pragadees15?tab=repositories">All repositories</a></sub>
 </div>
 
-## 06 / Let's talk
+## 06 / The garden
+
+<div align="center">
+  <a href="https://github.com/egorthinks/git-bonsai">
+    <img src="https://raw.githubusercontent.com/Pragadees15/Pragadees15/main/assets/bonsai.gif" alt="Animated pixel-art bonsai tree grown from Pragadeeswaran's GitHub history" width="316">
+  </a>
+  <br/>
+  <sub>My commit history as a living bonsai · grown daily by <a href="https://github.com/Pragadees15/Pragadees15/blob/main/.github/workflows/bonsai.yml">GitHub Actions</a> · <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
+</div>
+
+## 07 / Let's talk
 
 I'm open to **AI/ML engineering roles**, **research collaborations**, and **full-stack builds** — especially work that needs both a strong model and a thoughtful interface.
 
